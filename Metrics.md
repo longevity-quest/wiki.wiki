@@ -34,7 +34,7 @@ Vision
 
 Genetics
 
-Cognition
+[Cognition](Cognition)
 
 Microbiome
 
