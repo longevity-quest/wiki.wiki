@@ -10,7 +10,7 @@ MoCA - Montreal Cognitive Assessment
 
 SLUMS
 
-mini-ACE
+mini-ACE - Mini-Addenbrooke’s Cognitive Examination
 
 MMSE
 
