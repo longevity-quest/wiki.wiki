@@ -2,11 +2,11 @@ Some screening tools for Mild Cognitive Impairment and Dementia:
 
 Mini-Cog
 
-GPCOG
+GPCOG - General Practitioner Assessment of Cognition
 
 FCT - Five-Minute Cognitive Test
 
-MoCOG
+MoCA - Montreal Cognitive Assessment
 
 SLUMS
 
