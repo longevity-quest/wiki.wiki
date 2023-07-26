@@ -32,7 +32,7 @@ Hearing
 
 Vision
 
-Genetics
+[Genetics](Genetics)
 
 [Cognition](Cognition)
 
