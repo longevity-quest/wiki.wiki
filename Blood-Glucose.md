@@ -4,7 +4,7 @@ Optimal Blood Glucose and Insulin management is critical for longevity. Here are
 
 ## How to measure
 
-Blood draw
+Blood Test
 
 CGM
 
