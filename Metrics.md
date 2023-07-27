@@ -6,7 +6,7 @@ Here are the characteristics of a human that are predictive of lifespan and heal
 
 [Blood Pressure](Blood-Pressure)
 
-Blood Glucose
+[Blood Glucose](Blood Glucose)
 
 Blood Lipids
 
