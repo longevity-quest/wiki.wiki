@@ -9,11 +9,13 @@ Target: 3.9 – 5.5 mmol/L
 # Triglycerides
 
 Target: 0.5 – 1.7 mmol/L
+
 Target (Mason): < 0.8 mmol/L
 
 # HDL
 
 Target: >1.5 mmol/L
+
 Target (Mason): HDL >= 1.3
 
 # LDL
