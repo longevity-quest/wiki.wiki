@@ -37,5 +37,7 @@ Target (Mason): <= 0.9
 References:
 
 https://www.victorchang.edu.au/high-cholesterol
+
 https://peterattiamd.com/early-and-aggressive-lowering-of-apob/
+
 Dr. Paul Mason - 'The truth about high cholesterol' - https://www.youtube.com/watch?v=rdgS3PuSuyg 
