@@ -24,7 +24,7 @@ Posture
 
 Sleep
 
-Body Composition
+[Body Composition](Body-Composition)
 
 Hearing
 
