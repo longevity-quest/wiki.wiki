@@ -22,4 +22,5 @@ http://www.reynoldsriskscore.org/default.aspx
 
 The fatty liver index is a validated surrogate marker of non-alcoholic fatty liver disease, calculated from: BMI, waist circumference, triglycerides, and GGT.
 
-Reference: The Fatty Liver Index: a simple and accurate predictor of hepatic steatosis in the general population - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1636651/
+Reference: 
+* The Fatty Liver Index: a simple and accurate predictor of hepatic steatosis in the general population - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1636651/
