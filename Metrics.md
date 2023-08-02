@@ -2,6 +2,8 @@
 
 Here are the characteristics of a human that are predictive of lifespan and healthspan. By improving your scores in these metrics you increase your chances of living a long and healthy life.
 
+[Risk Scores](Risk-Scores)
+
 [Blood Pressure](Blood-Pressure)
 
 [Blood Glucose](Blood-Glucose)
