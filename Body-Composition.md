@@ -16,3 +16,6 @@ Body mass index (BMI) is weight (kg)/height (m)2.
 
 
 # Appendicular Lean Mass Index (ALMI)
+
+
+# Visceral adipose tissue
