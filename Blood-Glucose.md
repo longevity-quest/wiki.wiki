@@ -26,3 +26,16 @@ CGM
 # Oral Glucose Tolerance Test (OGTT)
 
 
+# Fasting Insulin
+
+
+# QUICKI
+
+Quantitative insulin sensitivity check index (QUICKI) calculated using fasted insulin and fasted glucose.
+
+Reference:
+* Quantitative insulin sensitivity check index: a simple, accurate method for assessing insulin sensitivity in humans - https://pubmed.ncbi.nlm.nih.gov/10902785/
+
+# HOMA-IR
+
+Another measure of insulin resistance calculated using fasted insulin and fasted glucose.
