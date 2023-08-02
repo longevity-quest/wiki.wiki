@@ -12,7 +12,7 @@ Here are the characteristics of a human that are predictive of lifespan and heal
 
 [Liver Function](Liver-Function)
 
-Cardio Metabolic Fitness
+[Cardiorespiratory Fitness](Cardiorespiratory-Fitness)
 
 Strength
 
