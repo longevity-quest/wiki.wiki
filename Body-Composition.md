@@ -18,4 +18,10 @@ Body mass index (BMI) is weight (kg)/height (m)2.
 # Appendicular Lean Mass Index (ALMI)
 
 
+How to Measure?
+
+DEXA scan.
+
+
+
 # Visceral adipose tissue
