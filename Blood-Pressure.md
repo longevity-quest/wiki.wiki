@@ -9,3 +9,7 @@ Target: < 120 mm Hg
 # Diastolic
 
 Target: < 80 mm Hg
+
+How to measure?
+
+Peter Attia recommends Omron Blood Pressure Monitors.
