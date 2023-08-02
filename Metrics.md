@@ -10,6 +10,8 @@ Here are the characteristics of a human that are predictive of lifespan and heal
 
 [Blood Lipids](Blood-Lipids)
 
+[Liver Function](Liver-Function)
+
 Cardio Metabolic Fitness
 
 Strength
