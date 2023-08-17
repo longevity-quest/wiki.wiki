@@ -22,6 +22,7 @@ CGM
 In healthy people, HbA1c values range between 4.0% and 5.6% (20 – 38 mmol/mol) - https://www.ncbi.nlm.nih.gov/pubmed/27398023
 
 
+
 > Peter Attia - Outlive p326 - "Overall, I like to keep average glucose at or below 100 mg/dL with a standard deviation of less than 15 mg/dL. These are aggressive goals: 100 mg/dL corresponds to an HbA1c of 5.1%"
 
 # Time in Range (TIR)
