@@ -12,14 +12,17 @@ CGM
 
 > The fasting glucose levels associated with the lowest mortality were 80–94 mg/dL regardless of sex and age.
 >
-> Association between fasting glucose and all-cause mortality according to sex and age: a prospective cohort study -https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5557842/
+> Association between fasting glucose and all-cause mortality according to sex and age: a prospective cohort study -
+> https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5557842/
 
 
 # HbA1c
 
 ## Target
 
-In healthy people, HbA1c values range between 4.0% and 5.6% (20 – 38 mmol/mol) - https://www.ncbi.nlm.nih.gov/pubmed/27398023
+> In healthy people, HbA1c values range between 4.0% and 5.6% (20 – 38 mmol/mol)
+>
+> Significance of HbA1c Test in Diagnosis and Prognosis of Diabetic Patients - https://www.ncbi.nlm.nih.gov/pubmed/27398023
 
 
 
