@@ -14,6 +14,12 @@
 
 * Shuttle runs, can be used to estimate VO2Max, see: A maximal multistage 20-m shuttle run test to predict VO2 max -https://pubmed.ncbi.nlm.nih.gov/7201922/
 
+* Rockport Walking Test - https://www.whyiexercise.com/rockport-walking-test.html
+
+## Target
+
+* The higher the better. Peter Attia wants his patients at the elite level (top 2%) for the age bracket 2 decades lower.
+
 # Max HR
 
 
