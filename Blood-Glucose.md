@@ -10,10 +10,15 @@ CGM
 
 ## Target
 
-> The fasting glucose levels associated with the lowest mortality were 80–94 mg/dL regardless of sex and age.
->
-> Association between fasting glucose and all-cause mortality according to sex and age: a prospective cohort study -
-> https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5557842/
+`A fasting blood sugar level less than 100 mg/dL (5.6 mmol/L) is normal. A fasting blood sugar level from 100 to 125 mg/dL (5.6 to 6.9 mmol/L) is considered prediabetes. If it's 126 mg/dL (7 mmol/L) or higher on two separate tests, you have diabetes.`
+
+`https://www.mayoclinic.org/diseases-conditions/diabetes/diagnosis-treatment/drc-20371451`
+
+
+`The fasting glucose levels associated with the lowest mortality were 80–94 mg/dL regardless of sex and age.
+
+Association between fasting glucose and all-cause mortality according to sex and age: a prospective cohort study -
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5557842/`
 
 
 # HbA1c
