@@ -29,6 +29,7 @@ CGM
 
 # Oral Glucose Tolerance Test (OGTT)
 
+https://www.mayoclinic.org/tests-procedures/glucose-tolerance-test/about/pac-20394296
 
 # Fasting Insulin
 
