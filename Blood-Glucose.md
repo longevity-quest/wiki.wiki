@@ -44,3 +44,7 @@ Reference:
 # HOMA-IR
 
 Another measure of insulin resistance calculated using fasted insulin and fasted glucose.
+
+# Links
+
+https://www.diabeteschart.org/mgmmol.html - Convert Glucose (mg/dl) to Glucose (mmol/L)
