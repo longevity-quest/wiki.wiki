@@ -20,6 +20,8 @@
 
 * The higher the better. Peter Attia wants his patients at the elite level (top 2%) for the age bracket 2 decades lower.
 
+![](https://www.nfpt.com/wp-content/uploads/2022/07/VO2-max-chart.jpeg)
+
 # Max HR
 
 
